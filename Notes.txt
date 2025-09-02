@@ -1,0 +1,10 @@
+DBT Data Build Tool 
+ETL : EXTRACT TRANSFORM LOAD . this is the 
+
+pyspark code 
+
+with dbt we need to have adapter ... because we need 
+compute we need to use the cluster , we need to use the cluster where we need to process the data 
+we have so many adapters like database adapter , snoflake adapter etc 
+
+uv init : to initialize the project !
